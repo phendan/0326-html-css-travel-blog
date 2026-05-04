@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Travel Blog</title>
+        <link rel="stylesheet" href="./styles/app.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <script src="./js/nav.js" defer></script>
+    </head>
+    <body>
+        <header class="page-header">
+            <!-- Header Buttons -->
+            <button class="header-button">
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                >
+                    <circle cx="4.16667" cy="10" r="1.66667" fill="#3F3F46" />
+                    <ellipse cx="10" cy="10" rx="1.66667" ry="1.66667" fill="#3F3F46" />
+                    <circle cx="15.8333" cy="10" r="1.66667" fill="#3F3F46" />
+                </svg>
+            </button>
+
+            <!-- Logo -->
+            <svg
+                width="32"
+                height="32"
+                viewBox="0 0 32 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                class="logo"
+            >
+                <mask
+                    id="mask0_1581_8892"
+                    style="mask-type: alpha"
+                    maskUnits="userSpaceOnUse"
+                    x="0"
+                    y="0"
+                    width="32"
+                    height="32"
+                >
+                    <circle cx="16" cy="16" r="16" fill="#18181B" />
+                </mask>
+                <g mask="url(#mask0_1581_8892)">
+                    <rect y="21" width="32" height="1" fill="#18181B" />
+                    <rect y="19" width="32" height="1" fill="#18181B" />
+                    <rect x="1" y="23" width="30" height="1" fill="#18181B" />
+                    <rect x="1" y="25.5" width="30" height="1" fill="#18181B" />
+                    <rect x="1" y="28.5" width="30" height="1" fill="#18181B" />
+                </g>
+                <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M31.8762 18C31.9579 17.3448 32 16.6773 32 16C32 7.16344 24.8366 0 16 0C7.16344 0 0 7.16344 0 16C0 16.6773 0.0420867 17.3448 0.123788 18H8.25204C8.08751 17.3608 8 16.6906 8 16C8 11.5817 11.5817 8 16 8C20.4183 8 24 11.5817 24 16C24 16.6906 23.9125 17.3608 23.748 18H31.8762ZM22.7101 18C22.8987 17.3663 23 16.695 23 16C23 12.134 19.866 9 16 9C12.134 9 9 12.134 9 16C9 16.695 9.10128 17.3663 9.28988 18H12.5351C12.1948 17.4117 12 16.7286 12 16C12 13.7909 13.7909 12 16 12C18.2091 12 20 13.7909 20 16C20 16.7286 19.8052 17.4117 19.4649 18H22.7101Z"
+                    fill="#18181B"
+                />
+            </svg>
+
+            <!-- Header Buttons -->
+            <button class="header-button">
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 20 20"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                >
+                    <path
+                        d="M11.9108 13.9226C11.5854 13.5972 11.5854 13.0695 11.9108 12.7441C12.2363 12.4186 12.7639 12.4186 13.0893 12.7441L16.4227 16.0774C16.7481 16.4029 16.7481 16.9305 16.4227 17.2559C16.0972 17.5814 15.5696 17.5814 15.2442 17.2559L11.9108 13.9226Z"
+                        fill="#3F3F46"
+                    />
+                    <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M3.33337 9.16671C3.33337 12.3884 5.94505 15 9.16671 15C12.3884 15 15 12.3884 15 9.16671C15 5.94505 12.3884 3.33337 9.16671 3.33337C5.94505 3.33337 3.33337 5.94505 3.33337 9.16671ZM13.3334 9.16671C13.3334 11.4679 11.4679 13.3334 9.16671 13.3334C6.86552 13.3334 5.00004 11.4679 5.00004 9.16671C5.00004 6.86552 6.86552 5.00004 9.16671 5.00004C11.4679 5.00004 13.3334 6.86552 13.3334 9.16671Z"
+                        fill="#3F3F46"
+                    />
+                </svg>
+            </button>
+
+            <nav class="main-navigation">
+                <ul>
+                    <div>
+                        <li>
+                            <a href="./index.html" class="active">
+                                <svg
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 20 20"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <g clip-path="url(#clip0_524_29)">
+                                        <path
+                                            d="M10.6614 2.77449C10.4856 2.59873 10.2472 2.5 9.99859 2.5C9.74999 2.5 9.51158 2.59873 9.33577 2.77449L2.77318 9.33708C2.60241 9.5139 2.50791 9.75071 2.51005 9.99653C2.51218 10.2423 2.61078 10.4775 2.7846 10.6513C2.95842 10.8251 3.19356 10.9237 3.43938 10.9259C3.68519 10.928 3.92201 10.8335 4.09882 10.6627L4.37351 10.388V16.5625C4.37351 16.8111 4.47229 17.0496 4.64811 17.2254C4.82392 17.4012 5.06238 17.5 5.31103 17.5H7.18605C7.4347 17.5 7.67316 17.4012 7.84897 17.2254C8.02479 17.0496 8.12356 16.8111 8.12356 16.5625V14.6875C8.12356 14.4388 8.22234 14.2004 8.39816 14.0245C8.57397 13.8487 8.81243 13.7499 9.06108 13.7499H10.9361C11.1847 13.7499 11.4232 13.8487 11.599 14.0245C11.7748 14.2004 11.8736 14.4388 11.8736 14.6875V16.5625C11.8736 16.8111 11.9724 17.0496 12.1482 17.2254C12.324 17.4012 12.5625 17.5 12.8111 17.5H14.6862C14.9348 17.5 15.1733 17.4012 15.3491 17.2254C15.5249 17.0496 15.6237 16.8111 15.6237 16.5625V10.388L15.8984 10.6627C16.0752 10.8335 16.312 10.928 16.5578 10.9259C16.8036 10.9237 17.0388 10.8251 17.2126 10.6513C17.3864 10.4775 17.485 10.2423 17.4871 9.99653C17.4893 9.75071 17.3948 9.5139 17.224 9.33708L10.6614 2.77449Z"
+                                            fill="currentColor"
+                                        />
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_524_29">
+                                            <rect width="20" height="20" fill="white" />
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 20 20"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M11.9108 13.9226C11.5854 13.5972 11.5854 13.0695 11.9108 12.7441C12.2363 12.4186 12.7639 12.4186 13.0893 12.7441L16.4227 16.0774C16.7481 16.4029 16.7481 16.9305 16.4227 17.2559C16.0972 17.5814 15.5696 17.5814 15.2442 17.2559L11.9108 13.9226Z"
+                                        fill="currentColor"
+                                    />
+                                    <path
+                                        fill-rule="evenodd"
+                                        clip-rule="evenodd"
+                                        d="M3.33337 9.16671C3.33337 12.3884 5.94505 15 9.16671 15C12.3884 15 15 12.3884 15 9.16671C15 5.94505 12.3884 3.33337 9.16671 3.33337C5.94505 3.33337 3.33337 5.94505 3.33337 9.16671ZM13.3334 9.16671C13.3334 11.4679 11.4679 13.3334 9.16671 13.3334C6.86552 13.3334 5.00004 11.4679 5.00004 9.16671C5.00004 6.86552 6.86552 5.00004 9.16671 5.00004C11.4679 5.00004 13.3334 6.86552 13.3334 9.16671Z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+
+                                Search
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 20 20"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        fill-rule="evenodd"
+                                        clip-rule="evenodd"
+                                        d="M9.16663 15.8562C9.16663 16.5983 10.129 16.8897 10.5407 16.2722L15.0559 9.49932C15.3882 9.0009 15.0309 8.33329 14.4319 8.33329H10.8333V4.14371C10.8333 3.40165 9.87087 3.11025 9.45926 3.72768L4.94398 10.5006C4.6117 10.999 4.96899 11.6666 5.56801 11.6666H9.16663V15.8562Z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+
+                                Discover
+                            </a>
+                        </li>
+                    </div>
+
+                    <div>
+                        <li>
+                            <a href="#">
+                                <svg
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 20 20"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        fill-rule="evenodd"
+                                        clip-rule="evenodd"
+                                        d="M11.25 4.99996C11.25 4.99996 11.0468 7.8571 9.85635 8.74996C9.85635 8.74996 10.4167 3.33329 8.81127 1.66663C8.81127 1.66663 8.81127 4.94044 7.32318 7.61901C6.62563 8.87458 5.83508 10.1181 5.83508 11.7857C5.83508 14.1666 8.7248 15 10.0042 15C11.5022 15 14.1667 14.1666 14.1667 11.25C14.1667 9.45098 11.25 4.99996 11.25 4.99996Z"
+                                        fill="currentColor"
+                                    />
+                                    <path
+                                        fill-rule="evenodd"
+                                        clip-rule="evenodd"
+                                        d="M7.27204 17.3504C7.40815 16.9421 7.79029 16.6666 8.22072 16.6666H11.7792C12.2096 16.6666 12.5918 16.9421 12.7279 17.3504L13.3333 19.1666H6.66663L7.27204 17.3504Z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+
+                                Blog
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 20 20"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        fill-rule="evenodd"
+                                        clip-rule="evenodd"
+                                        d="M9.64583 17.6666C5.14583 17.6666 2.375 14.5 2.375 10.4791C2.375 5.72913 6.14583 2.54163 10.4375 2.54163C14.5417 2.54163 17.6042 5.06246 17.6042 9.04163C17.6042 12.6666 15.6875 14.1041 13.7708 14.1041C12.8333 14.1041 12.0625 13.6666 11.7292 13.0416C11.0833 13.6666 10.1042 14.0625 9.16667 14.0625C6.875 14.0625 5.70833 12.4375 5.70833 10.4791C5.70833 7.95829 7.54167 5.91663 10.2292 5.91663C11 5.91663 11.625 6.12496 12.1042 6.47913L12.1875 6.12496H14.1667L13.1875 10.7083C13 11.625 13.2083 12.3541 14.1042 12.3541C15.2083 12.3541 15.8542 11.4375 15.8542 8.99996C15.8542 5.74996 13.2917 4.22913 10.4167 4.22913C7.1875 4.22913 4.20833 6.45829 4.20833 10.4791C4.20833 13.7708 6.3125 15.9166 9.64583 15.9166C10.8958 15.9166 12.1875 15.6458 13.3125 15.0625L14 16.75C12.7083 17.3333 11 17.6666 9.64583 17.6666ZM9.5 12.1041C10.0417 12.1041 10.5833 11.9583 11.0208 11.5208L11.6875 8.43746C11.3125 8.04163 10.7708 7.85413 10.25 7.85413C8.875 7.85413 7.875 8.91663 7.875 10.3125C7.875 11.3958 8.39583 12.1041 9.5 12.1041Z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+
+                                Contact
+                            </a>
+                        </li>
+                    </div>
+
+                    <div class="auth">
+                        <li>
+                            <a href="#">
+                                <svg
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 20 20"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        d="M9.99996 9.16667C8.15901 9.16667 6.66663 7.67428 6.66663 5.83333C6.66663 3.99238 8.15901 2.5 9.99996 2.5C11.8409 2.5 13.3333 3.99238 13.3333 5.83333C13.3333 7.67428 11.8409 9.16667 9.99996 9.16667Z"
+                                        fill="currentColor"
+                                    />
+                                    <path
+                                        d="M2.50054 16.8326C2.82355 12.8554 6.05159 10.8333 9.98612 10.8333C13.976 10.8333 17.2541 12.7443 17.4983 16.8333C17.508 16.9962 17.4983 17.5 16.8722 17.5C13.7843 17.5 9.1956 17.5 3.10625 17.5C2.89726 17.5 2.48295 17.0493 2.50054 16.8326Z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+
+                                Login
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./register.html">
+                                <svg
+                                    width="20"
+                                    height="20"
+                                    viewBox="0 0 20 20"
+                                    fill="none"
+                                    xmlns="http://www.w3.org/2000/svg"
+                                >
+                                    <path
+                                        fill-rule="evenodd"
+                                        clip-rule="evenodd"
+                                        d="M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10ZM10 13C11.6569 13 13 11.6569 13 10C13 8.34315 11.6569 7 10 7C8.34315 7 7 8.34315 7 10C7 11.6569 8.34315 13 10 13Z"
+                                        fill="currentColor"
+                                    />
+                                </svg>
+
+                                Sign Up
+                            </a>
+                        </li>
+                    </div>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section class="featured-item">
+                <div class="featured-item__image-container">
+                    <img src="./images/view.png" alt="View of the Room" />
+                    <div class="featured-item__gradient-overlay"></div>
+                    <div class="featured-item__star-accent">
+                        <svg
+                            width="20"
+                            height="20"
+                            viewBox="0 0 20 20"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                        >
+                            <g filter="url(#filter0_d_1_170)">
+                                <path
+                                    fill-rule="evenodd"
+                                    clip-rule="evenodd"
+                                    d="M9.99999 14.7006L6.59634 16.49C6.18897 16.7041 5.68511 16.5475 5.47094 16.1401C5.38566 15.9779 5.35623 15.7921 5.38721 15.6115L6.03725 11.8215L3.28364 9.13736C2.95407 8.81611 2.94733 8.28851 3.26858 7.95894C3.3965 7.8277 3.56412 7.7423 3.74548 7.71595L7.55088 7.16299L9.25271 3.71471C9.45639 3.302 9.95608 3.13255 10.3688 3.33624C10.5331 3.41735 10.6662 3.55037 10.7473 3.71471L12.4491 7.16299L16.2545 7.71595C16.7099 7.78213 17.0255 8.205 16.9593 8.66045C16.933 8.84181 16.8476 9.00943 16.7163 9.13736L13.9627 11.8215L14.6128 15.6115C14.6906 16.0651 14.3859 16.4959 13.9323 16.5737C13.7517 16.6047 13.5659 16.5752 13.4036 16.49L9.99999 14.7006Z"
+                                    fill="#EEF2FF"
+                                />
+                            </g>
+                            <defs>
+                                <filter
+                                    id="filter0_d_1_170"
+                                    x="1.03198"
+                                    y="2.25"
+                                    width="17.9361"
+                                    height="17.3358"
+                                    filterUnits="userSpaceOnUse"
+                                    color-interpolation-filters="sRGB"
+                                >
+                                    <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                                    <feColorMatrix
+                                        in="SourceAlpha"
+                                        type="matrix"
+                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
+                                        result="hardAlpha"
+                                    />
+                                    <feOffset dy="1" />
+                                    <feGaussianBlur stdDeviation="1" />
+                                    <feColorMatrix
+                                        type="matrix"
+                                        values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"
+                                    />
+                                    <feBlend
+                                        mode="normal"
+                                        in2="BackgroundImageFix"
+                                        result="effect1_dropShadow_1_170"
+                                    />
+                                    <feBlend
+                                        mode="normal"
+                                        in="SourceGraphic"
+                                        in2="effect1_dropShadow_1_170"
+                                        result="shape"
+                                    />
+                                </filter>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="featured-item__details">
+                    <header class="featured-item__header">
+                        <h2 class="featured-item__heading">Paradise Beach</h2>
+                        <h3 class="featured-item__subheading">
+                            <span>Island Resort</span>
+                            <div class="dot"></div>
+                            <span class="tags">Ocean View, All Inclusive</span>
+                        </h3>
+                    </header>
+
+                    <div class="featured-item__sentiment">
+                        <h2 class="featured-item__review-count">3.4k <span>reviews</span></h2>
+                        <div class="featured-item__rating">Strongly Positive</div>
+                    </div>
+
+                    <ul class="featured-item__destination-perks">
+                        <li>
+                            <svg
+                                width="20"
+                                height="20"
+                                viewBox="0 0 20 20"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M14.7817 5.29362C15.0798 4.94294 15.6057 4.9003 15.9564 5.19837C16.307 5.49644 16.3497 6.02236 16.0516 6.37303L8.96828 14.7064C8.66553 15.0625 8.12908 15.1001 7.7797 14.7895L4.0297 11.4562C3.68571 11.1504 3.65473 10.6237 3.96049 10.2797C4.26626 9.9357 4.79298 9.90472 5.13697 10.2105L8.25018 12.9778L14.7817 5.29362Z"
+                                    fill="#A5B4FC"
+                                />
+                            </svg>
+                            Ocean View Room
+                        </li>
+                        <li>
+                            <svg
+                                width="20"
+                                height="20"
+                                viewBox="0 0 20 20"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M14.7817 5.29362C15.0798 4.94294 15.6057 4.9003 15.9564 5.19837C16.307 5.49644 16.3497 6.02236 16.0516 6.37303L8.96828 14.7064C8.66553 15.0625 8.12908 15.1001 7.7797 14.7895L4.0297 11.4562C3.68571 11.1504 3.65473 10.6237 3.96049 10.2797C4.26626 9.9357 4.79298 9.90472 5.13697 10.2105L8.25018 12.9778L14.7817 5.29362Z"
+                                    fill="#A5B4FC"
+                                />
+                            </svg>
+                            7 Days & Nights
+                        </li>
+                        <li>
+                            <svg
+                                width="20"
+                                height="20"
+                                viewBox="0 0 20 20"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                            >
+                                <path
+                                    d="M14.7817 5.29362C15.0798 4.94294 15.6057 4.9003 15.9564 5.19837C16.307 5.49644 16.3497 6.02236 16.0516 6.37303L8.96828 14.7064C8.66553 15.0625 8.12908 15.1001 7.7797 14.7895L4.0297 11.4562C3.68571 11.1504 3.65473 10.6237 3.96049 10.2797C4.26626 9.9357 4.79298 9.90472 5.13697 10.2105L8.25018 12.9778L14.7817 5.29362Z"
+                                    fill="#A5B4FC"
+                                />
+                            </svg>
+                            Breakfast Included
+                        </li>
+                    </ul>
+
+                    <a href="#" class="featured-item__cta">View Details</a>
+
+                    <svg
+                        aria-hidden="true"
+                        class="featured-item__accent"
+                        width="375"
+                        height="40"
+                        viewBox="0 0 375 40"
+                        fill="none"
+                        preserveAspectRatio="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                    >
+                        <path d="M0 0H375V40H0V0Z" fill="var(--indigo-200)" />
+                        <path d="M0 0H375V40L0 21.5V0Z" fill="var(--indigo-400)" />
+                        <path d="M375 0H0L375 40V0Z" fill="var(--indigo-600)" />
+                    </svg>
+                </div>
+            </section>
+        </main>
+    </body>
+</html>
